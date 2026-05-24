@@ -1,0 +1,785 @@
+:root {
+  --primary-colot: #d5ae7d;
+  --secondary-color: #544945;
+  --white-color: #fff;
+  --black-color: #000;
+  --gray-color: #c4c4c4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "iransan";
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: var(--black-color);
+}
+button {
+  border: none;
+  background: none;
+}
+
+/* navbar start */
+
+/* windows header */
+.main-header {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.navbar {
+  justify-content: center;
+  align-items: center;
+  display: none;
+}
+.navbar-top {
+  max-width: 1370px;
+  max-height: 80px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar-top-seach-form {
+  display: flex;
+  justify-content: space-between;
+  width: 750px;
+  align-items: center;
+  border-radius: 20px;
+  padding: 5px 10px;
+  border: 1px solid #8f8f8f;
+}
+
+.navbar-top-search-input {
+  font-family: "iransan";
+  border: none;
+  outline: none;
+}
+.navbar-top-search-submit {
+  color: white;
+  background-color: var(--primary-colot);
+  border-radius: 100%;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.navbar-texts {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+.navbar-texts-svg {
+  margin-left: 10px;
+}
+
+.navbat-texts-p {
+  font-family: "iransan";
+}
+
+.navbar-texts-blue {
+  color: var(--primary-colot);
+  font-family: "iransan";
+}
+.navbar-bottom {
+  background-color: #d5ad7d8c;
+}
+.navbar-bottom-container {
+  max-width: 1370px;
+  margin: auto;
+}
+.navbar-bottom-ul {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-bottom-button {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 20px;
+  margin-left: 10px;
+}
+.navbar-bottom-button-svg {
+  background-color: var(--primary-colot);
+  cursor: pointer;
+  color: white;
+  border-radius: 100%;
+  margin-left: 5px;
+  padding: 10px;
+}
+.navbar-bottom-button-text {
+  transition: color 0.25s ease;
+  font-family: "iransan";
+}
+.navbar-bottom-button-text:hover {
+  color: rgba(0, 0, 0, 0.4);
+}
+.navbar-bottom-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1370px;
+  max-height: 80px;
+}
+.navbar-bottom-ul-a {
+  margin-left: 10px;
+  padding: 10px;
+  border-radius: 20px;
+}
+.navbar-bottom-ul-a-svg {
+  display: flex;
+  align-items: center;
+  margin-left: 5px;
+  background-color: var(--white-color);
+  padding: 5px;
+  border-radius: 50%;
+}
+.navbar-bottom-ul-svg-a {
+  display: flex;
+  align-items: center;
+  margin-left: 5px;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  border-radius: 50%;
+  margin-left: 5px;
+  background-color: var(--white-color);
+}
+.navbar-bottom-ul-a-1 {
+  display: flex;
+  align-items: center;
+  margin-left: 5px;
+}
+.navbar-bottom-ul-a:hover {
+  color: var(--primary-colot);
+  background-color: var(--secondary-color);
+}
+/* window header end */
+
+/* windows navmenu */
+.navbar-menu-windows {
+  width: 300px;
+  height: 100vh;
+  position: absolute;
+  right: -310px;
+  top: 0;
+  z-index: 3;
+  background-color: var(--white-color);
+  transition: all 0.6s ease;
+}
+.navbar-menu-open {
+  right: 0;
+}
+.navbar-menu-li {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.navbar-menu-li-fist {
+  display: flex;
+  font-weight: 700;
+  margin-left: 20px;
+  color: var(--primary-colot);
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--gray-color);
+}
+.navbar-menu-li-fist-svg {
+  cursor: pointer;
+}
+
+/* windows navmenu end */
+
+/* windows submenu start */
+.navbar-menu-windows-submenu-man {
+  width: 300px;
+  height: 100vh;
+  position: absolute;
+  right: -310px;
+  top: 0;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  z-index: 2;
+  background-color: var(--white-color);
+  transition: all 0.6s ease;
+  border-right: 1px solid var(--gray-color);
+}
+.navbar-menu-windows-submenu-woman {
+  width: 300px;
+  height: 100vh;
+  position: absolute;
+  right: -310px;
+  top: 0;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  z-index: 2;
+  background-color: var(--white-color);
+  transition: all 0.6s ease;
+  border-right: 1px solid var(--gray-color);
+}
+.navbar-menu-windows-submenu-open {
+  right: 300px;
+}
+
+/* mobile header start*/
+.navbar-mobile {
+  margin: 10px 15px;
+}
+.navbar-mobile-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar-mobile-seach-form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  padding: 5px 10px;
+  border: 1px solid #8f8f8f;
+  margin-top: 10px;
+}
+.navbar-mobile-search-input {
+  font-family: "iransan";
+  border: none;
+  outline: none;
+}
+.navbar-mobile-search-submit {
+  color: white;
+  background-color: #d5ae7d;
+  border-radius: 100%;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 1;
+  display: none;
+  background-color: #0000003d;
+  transition: all 0.5s ease;
+}
+.overlay-visible {
+  display: block;
+}
+
+/* navbar end */
+
+/* hamberger bar start */
+.hambeger-bar {
+  max-width: 1370px;
+  margin: auto;
+  margin-top: 5rem;
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  align-items: center;
+}
+.hambeger-bar-texts {
+  font-weight: 700;
+  margin-left: 5px;
+  font-size: 14px;
+  color: var(--gray-color);
+}
+.hambeger-bar-text-active {
+  color: var(--black-color);
+}
+.turn-arrow {
+  transform: rotate(180deg);
+}
+.hambeger-bar-svg {
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: scale(5);
+}
+
+/* hamberger bar end */
+
+/* product detail start */
+.product-detail {
+  display: flex;
+  max-width: 1370px;
+  margin: auto;
+  margin-top: 30px;
+}
+.product-detail-images {
+  display: flex;
+
+}
+.product-detail-little-image {
+  width: 60%;
+  margin-bottom: 20px;
+  opacity: 0.4;
+  transition: opacity 0.3s ease; 
+}
+.product-detail-little-image.active,
+.product-detail-little-image:hover{
+opacity: 1;
+}
+.product-detail-little-images-container{
+  max-width: 185px;
+}
+.product-detail-little-images {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-detail-big-image-contianer{
+  width: 495px;
+  position: relative;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.product-detail-big-off{
+  position: absolute;
+  top:1.5rem;
+  left:1.5rem;
+  background-color: var(--primary-colot);
+  color: var(--white-color);
+  padding: 5px 8px;
+  border-radius: 10px;
+}
+
+.product-detail-big-image {
+  width: 495px;
+  cursor: zoom-in;
+  height: 660px;
+  background-position: center;
+  transition: transform 0.5s ease-in-out, transform-origin 0.5s ease-in-out;
+  transform-origin: 0 0;
+}
+.product-detail-big-image:hover{
+  transform: scale(1.5);
+}
+.product-detail-detail {
+  margin-right: 70px;
+  width: 631px;
+  padding: 40px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+.product-detail-text {
+  color: #333;
+  font-size: 18px;
+}
+.product-detail-main-price {
+  color: var(--gray-color);
+  font-size: 20px;
+  font-weight: 700;
+}
+.product-detail-text-off-price {
+  color: var(--primary-colot);
+  font-size: 20px;
+  font-weight: 700;
+}
+.product-detail-ul {
+  list-style: none; /* Remove default bullet points */
+  padding-left: 20px;
+}
+.product-detail-li {
+  position: relative; /* Needed for absolute positioning of the ::before element */
+  margin-bottom: 10px;
+  color: var(--gray-color);
+}
+.product-detail-li::before {
+  content: "◄"; /* Unicode character for a right-pointing arrow */
+  position: absolute;
+  right: -20px; /* Position the arrow */
+  color: black; /* Arrow color */
+  font-size: 0.7em; /* Adjust arrow size */
+}
+
+.product-detail-add-remove {
+  display: inline-flex;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+  width: 100px;
+  height: 40px;
+  font-family: sans-serif;
+}
+
+.product-detail-add-remove div {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  color: #444;
+  border-right: 1px solid #e0e0e0;
+  user-select: none;
+  transition: all 0.3s ease;
+  font-family: "iransan";
+}
+.product-detail-hover:hover {
+  background-color: var(--primary-colot);
+  cursor: pointer;
+}
+
+.product-detail-button {
+  font-size: 18px;
+  background-color: var(--primary-colot);
+  color: var(--white-color);
+  cursor: pointer;
+  padding: 10px 10px;
+  border-radius: 10px;
+}
+.product-detail-like {
+  display: flex;
+  margin-top: 20px;
+  align-items: center;
+  border-bottom: 1px solid var(--gray-color);
+  padding-bottom: 20px;
+  cursor: pointer;
+}
+.product-detail-like-text {
+  margin-right: 10px;
+  transition: color 0.3s ease;
+}
+.product-detail-like-text:hover{
+  color:var(--gray-color);
+}
+.product-detail-add {
+  margin-left: 10px;
+  color: var(--gray-color);
+  font-size: 20px;
+}
+
+.product-detail-amount {
+  margin-left: 10px;
+  font-size: 18px;
+  color: var(--gray-color);
+  border: 1px solid var(--gray-color);
+  padding: 0px 15px;
+}
+.product-detail-remove {
+  margin-left: 10px;
+  color: var(--gray-color);
+
+  font-size: 20px;
+}
+.product-detail-add:hover {
+  background-color: var(--primary-colot);
+}
+.product-detail-remove:hover {
+  background-color: var(--primary-colot);
+}
+
+.product-detail-tag-section {
+  margin-top: 20px;
+}
+.product-detail-tag-ask {
+  margin-top: 10px;
+}
+.product-detail-tag {
+  color: var(--gray-color);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.product-detail-tag:hover {
+  color: var(--black-color);
+}
+/* product detail end */
+
+
+/* product review explanation start */
+
+.product-review-explanation{
+  border-top: 1px solid var(--gray-color);
+} 
+.product-review-explanation-header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-review-explanation{
+  max-width: 1370px;
+  margin: auto;
+  margin-top: 70px;
+}
+
+.product-nav-buttons{
+  padding-top: 5px;
+  position: relative;
+}
+.product-nav-buttons::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 0;
+  height: 3px;
+  background: var(--primary-colot);
+  transition: all 0.3s ease;
+}
+
+.product-nav-buttons.active::before {
+  left: 0;
+  width: 100%;
+}
+
+
+.product-review-explanation-header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: #000000b7;
+}
+.product-explanation-header{
+ margin-left: 30px;
+ cursor: pointer;
+}
+.product-review-header{
+  cursor: pointer;
+}
+.product-explanation{
+  margin-top: 40px;
+}
+.product-explanation-text{
+  color: #646464;
+  font-size: 14px;
+}
+.product-sections{
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+}
+.product-sections.hidden{
+  opacity: 0;
+  visibility: hidden;
+  height: 0; /* This helps collapse the space */
+  padding: 0; /* Collapse padding too */
+  margin-top: 0;
+  border: none; /* Remove border when hidden */
+  pointer-events: none; /* Prevent interaction when hidden */
+}
+.product-sections.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.product-review{
+  display: flex;
+  justify-content: space-between;
+  border: none;
+  box-shadow: none;
+}
+.product-review-star-rating-text{
+  display: flex;
+  align-items: center;
+}
+
+.product-review-star-rating { 
+  display: flex;
+  font-size: 25px; /* Adjust size as needed */
+  color: #ccc; /* Default color for empty stars */
+  unicode-bidi: bidi-override; /* Helps with right-to-left text if needed, though not strictly for stars */
+}
+
+.product-review-star-rating input[type="radio"] {
+  display: none; /* Hide the actual radio buttons */
+}
+
+.product-review-star-rating label.star {
+  cursor: pointer;
+  padding: 0 1px; /* Spacing between stars */
+  transition: color 0.2s ease-in-out; /* Smooth transition for hover */
+}
+
+/* Hover effect: When hovering over a label, change the color of that label and any preceding labels */
+.product-review-star-rating label.star:hover,
+.product-review-star-rating label.star:hover ~ label.star {
+  color: #FFD700; /* Gold color for hovered stars */
+}
+
+/* Checked state: When a radio button is checked, color the corresponding label and any preceding labels */
+.product-review-star-rating input[type="radio"]:checked ~ label.star,
+.product-review-star-rating input[type="radio"]:checked ~ label.star ~ label.star {
+  color: #FFD700; /* Gold color for selected stars */
+}
+
+.product-review-text-area{
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+}
+.product-review-text-area{
+  border-radius: 5px;
+  border-color: var(--gray-color);
+  outline: none;
+}
+.product-review-text-area input{
+  border: 1px solid var(--gray-color);
+  border-radius: 5px;
+  outline: none;
+}
+.product-review-text-area input:focus{
+  border-color: none;
+}
+
+.product-review-submit{
+  font-size: 20px;
+  padding: 5px 10px;
+  background-color: var(--primary-colot);
+  color: var(--white-color);
+  border-radius: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* product review explanation end */
+
+
+/* footer */
+
+.footer {
+  background-color: #303030;
+  width: 70%;
+  padding: 0px 50px;
+  position: relative;
+  height: 568px;
+  margin: auto;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 100px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.footer::before {
+  content: ""; /* Required for pseudo-elements */
+  background-color: var(--primary-colot);
+  transform: scaleX(1.1);
+  position: absolute;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  bottom: 0;
+  left: 0; /* Stretch to left edge */
+  right: 0; /* Stretch to right edge */
+  height: 500px; /* Or adjust as needed */
+  z-index: -1; /* This will now place it behind the footer's content */
+}
+.footer-top-side {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: start;
+  margin-top: 75px;
+}
+
+.footer-top-right {
+  display: flex;
+}
+.footer-about-us {
+  max-width: 325px;
+}
+.footer-about-us-top {
+}
+.footer-about-us-botton {
+}
+.footer-fast-reach {
+  max-width: 325px;
+}
+.footer-top-left {
+}
+.footer-user-account {
+  max-width: 325px;
+}
+.footer-reach-us {
+  max-width: 325px;
+}
+
+.footer-headers {
+  color: var(--white-color);
+  font-size: 20px;
+  font-weight: 700;
+}
+.footer-headers-en {
+  color: rgba(255, 255, 255, 0.7);
+}
+.footer-header-flex {
+  display: flex;
+  flex-direction: column;
+}
+.footer-text {
+  color: rgba(255, 255, 255, 0.7);
+}
+.footer-text-hover {
+  color: rgba(255, 255, 255, 0.7);
+}
+.footer-text-hover:hover {
+  color: var(--primary-colot);
+}
+.footer-ul {
+  padding: 0;
+}
+.footer-reach-us-marging {
+  margin: 16px 0px;
+}
+.footer-line-x {
+  background-color: var(--gray-color);
+  height: 90%;
+  width: 1px;
+}
+.footer-bottom-side {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-bottom-left {
+  display: flex;
+  align-items: center;
+}
+.footer-bottom-text-max-width {
+  max-width: 250px;
+}
+.footer-botto-marging {
+  margin-left: 20px;
+}
+
+/* break point */
+@media (min-width: 1024px) {
+  .navbar {
+    display: block;
+  }
+  .navbar-mobile {
+    display: none;
+  }
+}
+
+@font-face {
+  font-family: "iransan";
+  src: url("/fonts/IRANSansWebFaNum.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "iransan";
+  src: url("/fonts/IRANSansWebFaNum_Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: bold;
+}
+
+@font-face {
+  font-family: "iransan";
+  src: url("/fonts/IRANSansWebFaNum_Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: light;
+}

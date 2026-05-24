@@ -1,0 +1,165 @@
+:root {
+  --primary-colot: #d5ae7d;
+  --secondary-color: #544945;
+  --white-color: #fff;
+  --black-color: #000;
+  --gray-color: #c4c4c4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "iransan";
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: var(--black-color);
+}
+button {
+  border: none;
+  background: none;
+}
+
+
+/* cheack out stage start */
+.cheack-out-stage-container {
+  max-width: 1370px;
+  margin: auto;
+  display: flex;
+  padding: 20px 0px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  margin-top: 30px;
+  box-shadow: 0 0 4px var(--black-color);
+}
+/* stage user in */
+.cheack-out-stage-links{
+  margin-left: 5px;
+  font-size: 20px;
+}
+.cheack-out-stage-helper-svg{
+  color: var(--primary-colot);
+  height: 25px;
+  width: 25px;
+}
+.cheack-out-stage-arrow-svg{
+  margin-left: 10px;
+  margin-right: 10px;
+  height: 20px;
+  width: 20px;
+}
+/* cheack out stage end */
+
+/* cheack out start */
+
+.cheack-out-container{
+  max-width: 1370px;
+  margin: auto;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.cheack-out-form{
+  min-width: 710px;
+  box-shadow: 0 0 4px var(--black-color);
+  padding: 20px 20px;
+  border-radius: 10px;
+}
+
+.cheack-out-form-inputs{
+  width: 80%;
+  border-radius: 5px;
+  height: 20px;
+  margin-bottom: 20px;
+  border: none;
+  box-shadow: 0 0 3px var(--black-color);
+}
+.cheack-out-form-inputs:focus{
+  border: none;
+  box-shadow: none;
+}
+.cheack-out-fomt-section{
+  width: 80%;
+  border-radius: 5px;
+  height: 20px;
+  margin-bottom: 20px;
+}
+
+.cheack-out-lastprice{
+  min-width: 570px;
+  box-shadow: 0 0 4px var(--black-color);
+  padding: 20px 20px;
+  border-radius: 10px;
+}
+
+.cheack-out-lastprice-title{
+  display: flex;
+  justify-content: center;
+}
+
+.cheack-out-lastprice-header{
+  display: flex;
+  flex-direction: column;
+}
+.cheack-out-lastprice-flex{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.cheack-out-lastprice-button{
+  width: 100%;
+  background-color: var(--primary-colot);
+  padding: 10px 0px;
+  color: var(--white-color);
+  font-size: 20px;
+  margin-top: 40px;
+  border-radius: 5px;
+}
+
+.cheack-out-lastprice-button-mobile{
+  width: 100%;
+  background-color: var(--primary-colot);
+  padding: 10px 0px;
+  color: var(--white-color);
+  font-size: 20px;
+  margin-top: 40px;
+  border-radius: 5px;
+  display: none;
+}
+
+.cheack-out-lastprice-flex-first{
+  font-size: 24px;
+  font-weight: 700;
+}
+.cheack-out-lastprice-flex-secend{
+  font-weight: 300;
+  font-size: 14px;
+}
+.cheack-out-lastprice-flex-third{
+  font-size: 18px;
+}
+.cheack-out-lastprice-flex-forth{
+  font-size: 16px;
+}
+
+/* cheack out end */
+
+
+
+
+/* break point */
+@media (min-width: 1024px) {
+  .navbar {
+    display: block;
+  }
+  .navbar-mobile {
+    display: none;
+  }
+}

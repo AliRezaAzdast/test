@@ -1,0 +1,363 @@
+@media (min-width: 1024px) {
+  .navbar {
+    display: block;
+  }
+  .navbar-mobile {
+    display: none;
+  }
+}
+
+@media (max-width: 1370px) {
+  .hero-container {
+    max-width: 1370px;
+  }
+  .about-us {
+    max-width: 1200px;
+  }
+  .about-us div {
+    margin: 0;
+    margin-bottom: 10px;
+  }
+  .our-users-container {
+    max-width: 1200px;
+  }
+  .our-users-loop-container {
+    max-width: 1200px;
+  }
+
+  .hero-card-image-hover-effect {
+    width: 250px;
+    height: 325px;
+  }
+  .hero-section {
+    height: 520px;
+  }
+  .hero-card-text {
+    white-space: nowrap;
+  }
+  .this-summer-animated-dot1-card,
+  .this-summer-animated-dot2-card,
+  .this-summer-animated-dot3-card {
+    width: 180px;
+    height: 450px;
+  }
+
+  .footer-top-side {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .footer-top-side div {
+    margin-bottom: 5px;
+  }
+  .footer-bottom-side {
+    flex-direction: column;
+  }
+  .footer-bottom-side div {
+    margin-bottom: 10px;
+  }
+  .footer-reach-us-marging div{
+    margin-bottom: 10px;
+  }
+  .footer-bottom-left {
+    flex-direction: column;
+  }
+  .footer {
+    height: 100%;
+  }
+  .product-detail{
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: none;
+  }
+  .product-detail-images{
+    flex-direction: column-reverse;
+    margin: 0;
+  }
+  .product-detail-little-images-container{
+    display: flex;
+    gap: 20px;
+    width: 230px;
+  }
+  .hambeger-bar{
+    padding: 0px 20px;
+    max-width: none;
+  }
+  .product-detail-detail{
+    margin: 0;
+  }
+  .product-review-explanation{
+    padding: 0px 20px;
+  }
+  .cheack-out-stage-container{
+    padding: 20px 20px;
+  }
+  .cheack-out-container{
+    padding: 0 20px;
+  }
+  .cheack-out-form{
+    min-width: 500px;
+  }
+  .cheack-out-lastprice{
+    min-width: 400px;
+  }
+  .footer-social{
+    flex-direction: column;
+    gap: 0;
+  }
+  .user-dashbord{
+    max-width: unset;
+    flex-direction: column;
+  }
+  .sidebar{
+    width: 100%;
+  }
+  .contentArea{
+    width: 100%;
+  }
+}
+
+@media (max-width: 1200px) {
+  .banner3 {
+    height: 340px;
+  }
+  .banner3-items {
+    flex-wrap: wrap;
+  }
+  .banner3-card {
+    margin-bottom: 15px;
+    margin-left: 30px;
+    display: flex;
+    align-items: center;
+  }
+  .banner3-card img {
+    width: 60px;
+  }
+  .navbat-texts-p {
+    font-size: 12px;
+  }
+  .navbar-top-seach-form {
+    width: 500px;
+  }
+  
+  .this-summer-animated-dot1-card {
+    right: -230px;
+  }
+  .search-item-contianer{
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-container {
+    flex-wrap: wrap;
+  }
+  .hero-card-frist {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  .hero-cards-invisble-low {
+    display: none;
+  }
+  .hero-section {
+    height: 800px;
+  }
+  .about-us {
+    flex-direction: column;
+    height: 100%;
+  }
+  .this-summer-text {
+    display: none;
+  }
+  .this-summer-animated-dot2-card{
+    left: -230px;
+  }
+  .product-detail-detail{
+    width: 80%;
+  }
+  .product-detail-big-image{
+    height: auto;
+    width: 100%;
+  }
+
+  .product-detail-big-image-contianer{
+    text-align: center;
+  }
+  
+  .product-review{
+    flex-direction: column-reverse;
+  }
+  .cheack-out-stage-container{
+    max-width: unset;
+  }
+  .cheack-out-container{
+    max-width: unset;
+    flex-direction: column-reverse;
+    gap: 20px;
+    align-items: center;
+  }
+  .cheack-out-stage-container{
+    max-width: 80%;
+  }
+  .cheack-out-lastprice{
+    min-width: 80%;
+  }
+  .cheack-out-form{
+    min-width: 80%;
+  }
+  .cheack-out-lastprice-button{
+    display: none;
+  }
+  .cheack-out-lastprice-button-mobile{
+    display: block;
+  }
+  .search-item-contianer{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .shpping-card-container{
+    grid-template-columns: 1fr;
+  }
+  .shpping-card-table-th {
+    padding: 10px; /* Reduce padding in table headers */
+    font-size: 12px; /* Slightly smaller font size for headers */
+  }
+  .shopping-card-table-td {
+    padding: 10px; /* Reduce padding in table cells */
+    font-size: 12px; /* Slightly smaller font size for cells */
+  }
+
+  .shpping-card-table-img {
+    width: 60px; /* Smaller image size */
+  }
+
+  .navbar-shopping-card-add-remove {
+    width: 70px; /* Adjust width of quantity selector */
+    height: 28px;
+  }
+
+  .navbar-shopping-card-add-remove div {
+    font-size: 11px;
+  }
+
+  .shpping-card-price {
+    height: auto; /* Allow price section to adjust its height */
+    margin-top: 20px; /* Add some space above the price section when it stacks */
+  }
+  .shpping-card-price-title{
+    font-size: 16px;
+  }
+  .shpping-card-price-text{
+    font-size: 13px;
+  }
+  .shpping-card-price-tuman{
+    font-size: 14px;
+  }
+  .shpping-card-price-link{
+    font-size: 14px;
+  }
+  .activity-summary-top-icon-text-contianer{
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .abboutus-left img {
+    width: 80%;
+  }
+  .this-summer{
+    display: none;
+  }
+  .abboutus-left {
+    display: flex;
+    justify-content: center;
+  }
+  .hero-cards-invisble-low-mobile {
+    display: none;
+  }
+  .product-detail-big-image-contianer{
+    width: unset;
+  }
+  .product-detail-little-images-container{
+    width: unset;
+  }
+  .search-item-contianer{
+    grid-template-columns: 1fr;
+  }
+  .shpping-card-container {
+    padding: 10px; /* Further reduce padding for very small screens */
+    gap: 15px; /* Increase gap slightly when stacked */
+  }
+
+  .shpping-card-table-th,
+  .shopping-card-table-td {
+    padding: 8px; /* Further reduce padding */
+    font-size: 10px; /* Significantly smaller font size */
+    text-align: center; /* Center align content in cells */
+  }
+
+  .shopping-card-table-td:first-child,
+  .shopping-card-table-td:nth-child(2) {
+    text-align: center; /* Center align the button and image */
+  }
+
+  .shpping-card-table-img {
+    width: 50px; /* Even smaller image size */
+  }
+
+  .navbar-shopping-card-add-remove {
+    width: 60px; /* Smaller quantity selector */
+    height: 25px;
+    margin: 0 auto; /* Center the quantity selector */
+  }
+
+  .navbar-shopping-card-add-remove div {
+    font-size: 10px;
+  }
+
+  /* Adjustments for the price section */
+  .shpping-card-price {
+    padding: 15px;
+    margin-top: 15px;
+  }
+  .shpping-card-price-title {
+    font-size: 14px;
+    text-align: center; /* Center align title */
+  }
+  .shpping-card-price-prices {
+    margin-top: 10px;
+  }
+  .shpping-card-price-flex {
+    margin-bottom: 8px; /* Reduce margin between price lines */
+
+
+  }
+  .shpping-card-price-flex span {
+    margin-bottom: 4px; /* Space between stacked items */
+  }
+  .shpping-card-price-flex span:last-child {
+    margin-bottom: 0;
+  }
+  .shpping-card-price-text,
+  .shpping-card-price-tuman {
+    font-size: 12px;
+  }
+  .shpping-card-color-primary {
+    font-size: 16px; /* Slightly larger for total price */
+  }
+  .shpping-card-price-link {
+    font-size: 13px;
+    padding: 8px 10px;
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .blog__image-wrapper {
+    height: 200px;
+  }
+}

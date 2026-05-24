@@ -1,0 +1,890 @@
+:root {
+  --primary-colot: #d5ae7d;
+  --secondary-color: #544945;
+  --white-color: #fff;
+  --black-color: #000;
+  --gray-color: #c4c4c4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "iransan";
+}
+
+*{
+  font-family: "iransan";
+}
+
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: var(--black-color);
+}
+button {
+  border: none;
+  background: none;
+}
+
+/* hero section start */
+
+.hero-section {
+  background-image:
+    url(/images/back-groun-pattern.png),
+    linear-gradient(350deg, #544945 36%, #121111 100%);
+  height: 680px;
+  width: 100%;
+  background-attachment: fixed;
+}
+.hero-container {
+  display: flex;
+
+  margin: auto;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  padding-top: 70px;
+}
+.hero-card-frist {
+  margin: 0px 10px;
+}
+
+.hero-text {
+  font-size: 31px;
+  color: #d1cdc7;
+  font-weight: 700;
+  line-height: 53px;
+}
+
+.hero-button {
+  color: var(--white-color);
+  border: 1px solid var(--gray-color);
+  border-radius: 5px;
+  padding: 10px 10px;
+}
+
+.hero-button:hover {
+  background-color: white;
+  color: var(--secondary-color);
+}
+.hero-cards {
+  margin: 0px 10px;
+  position: relative;
+  background-color: var(--white-color);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+.hero-card-image-hover-effect {
+  width: 300px;
+  height: 400px;
+  background-size: cover; /* Adjust as needed: cover, contain, etc. */
+  background-position: center;
+  background-repeat: no-repeat;
+  cursor: pointer; /* Indicates it's interactive */
+  transition: background-image 0.3s ease; /* Smooth transition for the background change */
+}
+.hero-card-image-transition {
+  width: 300px;
+  height: 400px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  overflow: hidden;
+  transition: background-image 0.2s ease-in-out;
+}
+
+.hero-card-text {
+  color: #333;
+  margin-top: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  margin-right: 10px;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+.hero-card-text:hover {
+  color: var(--gray-color);
+}
+.hero-card-prices {
+  display: flex;
+  align-items: center;
+  margin: 5px 10px;
+}
+.hero-card-main-price {
+  margin-left: 10px;
+  color: var(--gray-color);
+}
+.hero-card-off-price {
+  color: var(--primary-colot);
+}
+.hero-card-off-number {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 12px;
+  border-radius: 20px;
+  padding: 5px 10px;
+  background-color: var(--primary-colot);
+  color: var(--white-color);
+}
+
+/* hero section end */
+
+/* about us start */
+
+.about-us {
+  max-width: 1370px;
+  width: 100%;
+  height: 40rem;
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  margin: auto;
+}
+.abboutus-right {
+  background-color: var(--white-color);
+  margin-left: -200px;
+  z-index: 1;
+  padding: 30px;
+  max-width: 600px;
+}
+.abboutus-right-title {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242424;
+}
+.abboutus-right-big-text {
+  color: #777;
+}
+.abboutus-right-botton-text {
+  color: #777;
+  border-left: 3px solid var(--primary-colot);
+}
+.abboutus-right-caontac-us-signuter {
+  display: flex;
+}
+.abboutus-right-signuter {
+  display: flex;
+}
+.abboutus-right-signuter-text {
+  color: #242424;
+}
+.abboutus-left {
+  margin-right: 80px;
+}
+/* about us end */
+
+/* banner 3 */
+.banner3 {
+  background-image: url("/images/back-groun-pattern.png");
+  background-color: #1d1d1d;
+  padding-top: 20px;
+  width: 100%;
+  height: 294px;
+  background-attachment: fixed;
+}
+.banner3-title {
+  color: var(--white-color);
+  border-bottom: 1px solid var(--primary-colot);
+  text-align: center;
+  margin: auto;
+  max-width: 300px;
+}
+.banner3-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+.banner3-card {
+  display: flex;
+  flex-direction: column;
+  margin-left: 80px;
+  color: var(--white-color);
+}
+.banner3-text {
+  margin-top: 20px;
+}
+
+/* banner 3 end */
+
+/* our users start */
+
+.our-users-container {
+  max-width: 1370px;
+  margin: auto;
+}
+
+.our-users-title {
+  color: var(--primary-colot);
+  margin: 50px 0px 10px 0px;
+}
+.our-users-underline {
+  background-color: var(--primary-colot);
+  height: 3px;
+  width: 110px;
+}
+.our-users-text {
+  color: var(--secondary-color);
+  margin: 0;
+}
+
+.our-users-loop-container {
+  max-width: 1370px;
+  height: 120px;
+  margin: auto;
+  overflow: hidden;
+  position: relative;
+}
+.our-users-loop-tracker {
+  display: flex;
+  animation: seamlessLoop 10s linear infinite;
+}
+.our-user-loop-items {
+  width: auto;
+  object-fit: contain;
+  margin-left: 50px;
+  margin-top: 40px;
+}
+
+@keyframes seamlessLoop {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(120vh); /* scroll exactly one full row width */
+  }
+}
+
+/* our user end */
+
+/* this summer section */
+
+.this-summer {
+  width: 100%;
+  height: 1094px;
+  background-image:
+    url(/images/back-groun-pattern.png),
+    radial-gradient(at center center, #544945 13%, #121111 100%);
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.this-summer-text {
+  font-size: 94px;
+  color: #b8b7b6;
+  font-weight: 300;
+  text-align: left;
+  font-family: sans-serif;
+  margin-left: 40px;
+}
+.this-summer-img {
+  height: 100%;
+}
+
+.this-summer-relative {
+  position: relative;
+}
+
+.this-summer-animated-dot1 {
+  top: 140px;
+  left: 150px;
+  height: 15px;
+  width: 15px;
+  position: absolute;
+  border-radius: 50%;
+  box-shadow:
+    0 0 20px var(--white-color),
+    0 0 40px var(--secondary-color),
+    0 0 60px var(--primary-colot);
+  background: radial-gradient(
+    circle at center,
+    var(--white-color) 20%,
+    var(--secondary-color) 40%,
+    var(--primary-colot) 70%
+  );
+  cursor: pointer;
+}
+.this-summer-animated-dot1::before {
+  content: "";
+  position: absolute;
+  top: 0px; /* Extend beyond the ball */
+  left: 0px; /* Extend beyond the ball */
+  width: 100%; /* Make it larger than the ball */
+  height: 100%; /* Make it larger than the ball */
+  background: radial-gradient(
+    circle at center,
+    var(--white-color) 10%,
+    var(--secondary-color) 30%,
+    var(--primary-colot) 60%
+  ); /* Similar gradient, maybe lighter */
+  border-radius: 50%;
+  box-shadow:
+    0 0 20px var(--white-color),
+    0 0 40px var(--secondary-color),
+    0 0 60px var(--primary-colot);
+  opacity: 0.7;
+  animation:
+    pulse 2s infinite ease-in-out,
+    glow-out 3s infinite ease-out; /* Combine animations */
+}
+.this-summer-animated-dot1::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 255, 255, 1) 10%,
+    rgba(255, 255, 255, 0) 60%
+  ); /* White, fading out */
+  border-radius: 50%;
+  opacity: 0; /* Start invisible */
+  transform: scale(0); /* Start small */
+  animation: scale-and-fade 2s infinite ease-out; /* Custom animation */
+  /* Place behind the ball */
+}
+
+.this-summer-animated-dot2 {
+  top: 400px;
+  left: 350px;
+  height: 15px;
+  width: 15px;
+  position: absolute;
+  border-radius: 50%;
+  box-shadow:
+    0 0 20px var(--white-color),
+    0 0 40px var(--secondary-color),
+    0 0 60px var(--primary-colot);
+  background: radial-gradient(
+    circle at center,
+    var(--white-color) 20%,
+    var(--secondary-color) 40%,
+    var(--primary-colot) 70%
+  );
+  cursor: pointer;
+}
+.this-summer-animated-dot2::before {
+  content: "";
+  position: absolute;
+  top: 0px; /* Extend beyond the ball */
+  left: 0px; /* Extend beyond the ball */
+  width: 100%; /* Make it larger than the ball */
+  height: 100%; /* Make it larger than the ball */
+  background: radial-gradient(
+    circle at center,
+    var(--white-color) 10%,
+    var(--secondary-color) 30%,
+    var(--primary-colot) 60%
+  ); /* Similar gradient, maybe lighter */
+  border-radius: 50%;
+  box-shadow:
+    0 0 20px var(--white-color),
+    0 0 40px var(--secondary-color),
+    0 0 60px var(--primary-colot);
+  opacity: 0.7;
+  animation:
+    pulse 2s infinite ease-in-out,
+    glow-out 3s infinite ease-out; /* Combine animations */
+}
+.this-summer-animated-dot2::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 255, 255, 1) 10%,
+    rgba(255, 255, 255, 0) 60%
+  ); /* White, fading out */
+  border-radius: 50%;
+  opacity: 0; /* Start invisible */
+  transform: scale(0); /* Start small */
+  animation: scale-and-fade 2s infinite ease-out; /* Custom animation */
+  /* Place behind the ball */
+}
+
+.this-summer-animated-dot3 {
+  bottom: 280px;
+  left: 230px;
+  height: 15px;
+  width: 15px;
+  position: absolute;
+  border-radius: 50%;
+  box-shadow:
+    0 0 20px var(--white-color),
+    0 0 40px var(--secondary-color),
+    0 0 60px var(--primary-colot);
+  background: radial-gradient(
+    circle at center,
+    var(--white-color) 20%,
+    var(--secondary-color) 40%,
+    var(--primary-colot) 70%
+  );
+  cursor: pointer;
+}
+.this-summer-animated-dot3::before {
+  content: "";
+  position: absolute;
+  top: 0px; /* Extend beyond the ball */
+  left: 0px; /* Extend beyond the ball */
+  width: 100%; /* Make it larger than the ball */
+  height: 100%; /* Make it larger than the ball */
+  background: radial-gradient(
+    circle at center,
+    var(--white-color) 10%,
+    var(--secondary-color) 30%,
+    var(--primary-colot) 60%
+  ); /* Similar gradient, maybe lighter */
+  border-radius: 50%;
+  box-shadow:
+    0 0 20px var(--white-color),
+    0 0 40px var(--secondary-color),
+    0 0 60px var(--primary-colot);
+  opacity: 0.7;
+  animation:
+    pulse 2s infinite ease-in-out,
+    glow-out 3s infinite ease-out; /* Combine animations */
+}
+.this-summer-animated-dot3::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 255, 255, 1) 10%,
+    rgba(255, 255, 255, 0) 60%
+  ); /* White, fading out */
+  border-radius: 50%;
+  opacity: 0; /* Start invisible */
+  transform: scale(0); /* Start small */
+  animation: scale-and-fade 2s infinite ease-out; /* Custom animation */
+  z-index: 10; /* Place behind the ball */
+}
+
+.this-summer-animated-dot1-card {
+  background-color: var(--white-color);
+  position: absolute;
+  animation: none;
+  top: -20px;
+  right: 20px;
+  height: 540px;
+  width: 250px;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.this-summer-animated-dot2-card {
+  background-color: var(--white-color);
+  position: absolute;
+  left: 20px;
+  top: -20px;
+  height: 540px;
+  width: 250px;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.this-summer-animated-dot3-card {
+  background-color: var(--white-color);
+  position: absolute;
+  z-index: 10;
+  left: 20px;
+  top: -20px;
+  height: 540px;
+  width: 250px;
+  padding: 20px;
+  transition: opacity 0.3s ease;
+  opacity: 0;
+}
+
+.this-summer-animated-hover-active {
+  opacity: 100%;
+  z-index: 10;
+}
+
+.this-summer-animated-dot1-card-image {
+  width: 100%;
+}
+.this-summer-animated-dot1-card-title {
+  text-align: center;
+  color: var(--black-color);
+}
+.this-summer-animated-dot1-card-title:hover {
+  color: var(--gray-color);
+}
+.this-summer-animated-dot1-card-del-price {
+  color: var(--gray-color);
+}
+.this-summer-animated-dot1-card-ptice {
+  color: var(--primary-colot);
+}
+.this-summer-animated-dot1-ul {
+  color: var(--gray-color);
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  position: relative;
+}
+.this-summer-animated-dot1-ul::after {
+  content: "";
+  height: 5px;
+  width: 5px;
+  border-radius: 50%;
+  background-color: var(--gray-color);
+  position: absolute;
+  right: -10px;
+  bottom: 6px;
+}
+
+.this-summer-animated-dot1-button {
+  display: flex;
+  width: 100%;
+  margin-top: 20px;
+  justify-content: center;
+  align-items: center;
+  font-family: 20px;
+  background-color: var(--primary-colot);
+  color: var(--white-color);
+  padding: 5px 5px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Keyframes for the pulsing glow */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+}
+
+/* Keyframes for the outer glow fading */
+@keyframes glow-out {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+}
+
+/* Keyframes for the scaling white circles */
+@keyframes scale-and-fade {
+  0% {
+    transform: scale(0);
+    opacity: 0.8;
+  }
+  60% {
+    /* Hold the scaled state for a bit */
+    transform: scale(1.5); /* Scales up */
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(2); /* Scales further */
+    opacity: 0; /* Fades out completely */
+  }
+}
+
+/* this summer section end */
+
+/* footer */
+
+.footer {
+  background-color: #303030;
+  width: 70%;
+  padding: 0px 50px;
+  position: relative;
+  height: 568px;
+  margin: auto;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 100px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.footer::before {
+  content: ""; /* Required for pseudo-elements */
+  background-color: var(--primary-colot);
+  transform: scaleX(1.1);
+  position: absolute;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  bottom: 0;
+  left: 0; /* Stretch to left edge */
+  right: 0; /* Stretch to right edge */
+  height: 500px; /* Or adjust as needed */
+  z-index: -1; /* This will now place it behind the footer's content */
+}
+.footer-top-side {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: start;
+  margin-top: 75px;
+}
+
+.footer-top-right {
+  display: flex;
+}
+
+.footer-links-flex {
+  display: flex;
+  justify-content: space-between;
+}
+.footer-about-us {
+  max-width: 325px;
+}
+.footer-about-us-top {
+}
+.footer-about-us-botton {
+}
+.footer-fast-reach {
+  max-width: 325px;
+  margin-left: 50px;
+}
+.footer-top-left {
+}
+.footer-user-account {
+  max-width: 325px;
+}
+.footer-reach-us {
+  max-width: 325px;
+}
+.footer-social {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.footer-headers {
+  color: var(--white-color);
+  font-size: 20px;
+  font-weight: 700;
+}
+.footer-link-svg-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.footer-link-svg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--primary-colot);
+  color: var(--primary-colot);
+  border-radius: 100%;
+  padding: 4px;
+}
+.footer-link-svg:hover {
+  background-color: var(--primary-colot);
+  color: var(--white-color);
+}
+.footer-headers-en {
+  color: rgba(255, 255, 255, 0.7);
+}
+.footer-header-flex {
+  display: flex;
+  flex-direction: column;
+}
+.footer-text {
+  color: rgba(255, 255, 255, 0.7);
+}
+.footer-text-hover {
+  color: rgba(255, 255, 255, 0.7);
+}
+.footer-text-hover:hover {
+  color: var(--primary-colot);
+}
+.footer-ul {
+  padding: 0;
+}
+.footer-reach-us-marging {
+  margin: 16px 0px;
+}
+.footer-line-x {
+  background-color: var(--gray-color);
+  height: 90%;
+  width: 1px;
+}
+.footer-bottom-side {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-bottom-left {
+  display: flex;
+  align-items: center;
+}
+.footer-bottom-text-max-width {
+  max-width: 250px;
+}
+.footer-botto-marging {
+  margin-left: 20px;
+}
+
+/* Blog Grid */
+.blog-section{
+  max-width: 1370px;
+  margin: auto;
+
+}
+
+.blogs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+/* Blog Card */
+.blog {
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.blog__image-wrapper {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+}
+
+.blog__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.blog__badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background-color: #fff;
+  color: #222;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blog__content {
+  padding: 20px;
+}
+
+.blog__category {
+  display: inline-block;
+  background-color: #f1e9d9;
+  color: #8c6f2f;
+  font-size: 12px;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.blog__title {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #222;
+}
+
+.blog__meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.blog__meta-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.blog__description {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.blog__button {
+  display: inline-block;
+  background-color: var(--primary-colot);
+  color: #222;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.blog__button:hover {
+  background-color: var(--secondary-color);
+  color: var(--white-color);
+  transform: scale(1.03);
+}
+
+/* @font-face {
+  font-family: "iransan";
+  src: url("/fonts/IRANSansWebFaNum.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "iransan";
+  src: url("/fonts/IRANSansWebFaNum_Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: bold;
+}
+
+@font-face {
+  font-family: "iransan";
+  src: url("/fonts/IRANSansWebFaNum_Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: light;
+} */
